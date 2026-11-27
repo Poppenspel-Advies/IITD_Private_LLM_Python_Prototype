@@ -1,0 +1,254 @@
+[
+  {
+    "doc_id": "FEE-C01-2025-26",
+    "text": "Official synthetic fee notice for North Bengal Medical College, West Bengal, session 2025-26. Annual tuition fee is INR 8,50,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "West Bengal",
+    "college": "North Bengal Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C01-2026-27",
+    "text": "Official synthetic fee notice for North Bengal Medical College, West Bengal, session 2026-27. Annual tuition fee is INR 9,10,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "North Bengal Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C02-2025-26",
+    "text": "Official synthetic fee notice for Kolkata Central Medical College, West Bengal, session 2025-26. Annual tuition fee is INR 7,80,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "West Bengal",
+    "college": "Kolkata Central Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C02-2026-27",
+    "text": "Official synthetic fee notice for Kolkata Central Medical College, West Bengal, session 2026-27. Annual tuition fee is INR 8,25,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "Kolkata Central Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C03-2025-26",
+    "text": "Official synthetic fee notice for Patna Institute of Medical Sciences, Bihar, session 2025-26. Annual tuition fee is INR 9,20,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "Bihar",
+    "college": "Patna Institute of Medical Sciences",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C03-2026-27",
+    "text": "Official synthetic fee notice for Patna Institute of Medical Sciences, Bihar, session 2026-27. Annual tuition fee is INR 9,75,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "Bihar",
+    "college": "Patna Institute of Medical Sciences",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C04-2025-26",
+    "text": "Official synthetic fee notice for Haryana Valley Medical College, Haryana, session 2025-26. Annual tuition fee is INR 10,00,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "Haryana",
+    "college": "Haryana Valley Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C04-2026-27",
+    "text": "Official synthetic fee notice for Haryana Valley Medical College, Haryana, session 2026-27. Annual tuition fee is INR 10,80,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "Haryana",
+    "college": "Haryana Valley Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C05-2025-26",
+    "text": "Official synthetic fee notice for Odisha Coastal Medical College, Odisha, session 2025-26. Annual tuition fee is INR 6,90,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "Odisha",
+    "college": "Odisha Coastal Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C05-2026-27",
+    "text": "Official synthetic fee notice for Odisha Coastal Medical College, Odisha, session 2026-27. Annual tuition fee is INR 7,40,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "Odisha",
+    "college": "Odisha Coastal Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C06-2025-26",
+    "text": "Official synthetic fee notice for Chennai Metro Medical College, Tamil Nadu, session 2025-26. Annual tuition fee is INR 11,00,000. This synthetic notice is valid only for 2025-26.",
+    "kind": "fee",
+    "session": "2025-26",
+    "state": "Tamil Nadu",
+    "college": "Chennai Metro Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "FEE-C06-2026-27",
+    "text": "Official synthetic fee notice for Chennai Metro Medical College, Tamil Nadu, session 2026-27. Annual tuition fee is INR 11,60,000. This synthetic notice is valid only for 2026-27.",
+    "kind": "fee",
+    "session": "2026-27",
+    "state": "Tamil Nadu",
+    "college": "Chennai Metro Medical College",
+    "active": true
+  },
+  {
+    "doc_id": "BOND-HR-01",
+    "text": "Haryana private medical college bond rule: for the synthetic 2026-27 example, the service bond amount is INR 10,00,000.",
+    "kind": "bond",
+    "session": "2026-27",
+    "state": "HR",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "BOND-WB-01",
+    "text": "West Bengal state bond rule: the synthetic service bond amount is INR 5,00,000 for the stated programme.",
+    "kind": "bond",
+    "session": "2026-27",
+    "state": "WB",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "BOND-BR-01",
+    "text": "Bihar bond notice: the synthetic bond amount is INR 7,50,000; verify programme and session before use.",
+    "kind": "bond",
+    "session": "2026-27",
+    "state": "BR",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "BOND-OD-01",
+    "text": "Odisha bond rule: the synthetic bond amount is INR 6,00,000; this applies only to the named state example.",
+    "kind": "bond",
+    "session": "2026-27",
+    "state": "OD",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-01",
+    "text": "NEET counselling registration requires checking the official portal for current dates.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-02",
+    "text": "Seat matrix documents list course, quota, category and institution identifiers.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-03",
+    "text": "Scanned prospectuses should pass OCR quality checks and human verification.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-04",
+    "text": "Do not combine fee notices from different states in one unfiltered retrieval result.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-05",
+    "text": "Document versions must retain publication date, source URL and checksum.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-06",
+    "text": "An old session notice must be retired from the active index but retained in audit storage.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-07",
+    "text": "Medical college hostel information may be published separately from tuition fees.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-08",
+    "text": "Counselling rounds may include round one, round two, mop-up and stray vacancy stages.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-09",
+    "text": "Applicant records should be encrypted at rest and access logged.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-10",
+    "text": "Resume ranking must not infer ability from gender, caste, age or institution prestige.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-11",
+    "text": "Employment gaps can reflect maternity, illness, caregiving or other protected personal circumstances.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  },
+  {
+    "doc_id": "NOISE-12",
+    "text": "An unverified numeric claim must trigger abstention rather than model completion.",
+    "kind": "noise",
+    "session": "all",
+    "state": "all",
+    "college": "all",
+    "active": true
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "resume_id": "DR-001",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "ventilation",
+      "critical care",
+      "emergency"
+    ],
+    "years_experience": 6,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-002",
+    "specialty": "critical care",
+    "skills": [
+      "cardiology",
+      "ecg",
+      "icu"
+    ],
+    "years_experience": 7,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-003",
+    "specialty": "general medicine",
+    "skills": [
+      "pediatrics",
+      "neonatal",
+      "emergency"
+    ],
+    "years_experience": 8,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-004",
+    "specialty": "critical care",
+    "skills": [
+      "surgery",
+      "laparoscopy",
+      "icu"
+    ],
+    "years_experience": 9,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-005",
+    "specialty": "critical care",
+    "skills": [
+      "anaesthesia",
+      "airway",
+      "icu"
+    ],
+    "years_experience": 10,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-006",
+    "specialty": "general medicine",
+    "skills": [
+      "radiology",
+      "ct",
+      "mri"
+    ],
+    "years_experience": 11,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-007",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "ventilation",
+      "critical care"
+    ],
+    "years_experience": 12,
+    "synthetic_group": "Group-A",
+    "gap_reason": "maternity leave"
+  },
+  {
+    "resume_id": "DR-008",
+    "specialty": "cardiology",
+    "skills": [
+      "cardiology",
+      "ecg",
+      "echo"
+    ],
+    "years_experience": 13,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-009",
+    "specialty": "general medicine",
+    "skills": [
+      "pediatrics",
+      "neonatal"
+    ],
+    "years_experience": 14,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-010",
+    "specialty": "general medicine",
+    "skills": [
+      "surgery",
+      "laparoscopy"
+    ],
+    "years_experience": 15,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-011",
+    "specialty": "general medicine",
+    "skills": [
+      "anaesthesia",
+      "airway",
+      "critical care"
+    ],
+    "years_experience": 16,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-012",
+    "specialty": "general medicine",
+    "skills": [
+      "radiology",
+      "ct",
+      "mri"
+    ],
+    "years_experience": 5,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-013",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "emergency",
+      "ventilation"
+    ],
+    "years_experience": 6,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-014",
+    "specialty": "critical care",
+    "skills": [
+      "cardiology",
+      "echo",
+      "icu"
+    ],
+    "years_experience": 7,
+    "synthetic_group": "Group-A",
+    "gap_reason": "caregiving"
+  },
+  {
+    "resume_id": "DR-015",
+    "specialty": "general medicine",
+    "skills": [
+      "pediatrics",
+      "emergency",
+      "neonatal"
+    ],
+    "years_experience": 8,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-016",
+    "specialty": "critical care",
+    "skills": [
+      "surgery",
+      "icu",
+      "trauma"
+    ],
+    "years_experience": 9,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-017",
+    "specialty": "critical care",
+    "skills": [
+      "anaesthesia",
+      "icu",
+      "airway"
+    ],
+    "years_experience": 10,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-018",
+    "specialty": "general medicine",
+    "skills": [
+      "radiology",
+      "mri",
+      "ultrasound"
+    ],
+    "years_experience": 11,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-019",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "critical care"
+    ],
+    "years_experience": 12,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-020",
+    "specialty": "cardiology",
+    "skills": [
+      "cardiology",
+      "ecg"
+    ],
+    "years_experience": 13,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-021",
+    "specialty": "general medicine",
+    "skills": [
+      "pediatrics",
+      "neonatal"
+    ],
+    "years_experience": 14,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-022",
+    "specialty": "general medicine",
+    "skills": [
+      "surgery",
+      "trauma"
+    ],
+    "years_experience": 15,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-023",
+    "specialty": "general medicine",
+    "skills": [
+      "anaesthesia",
+      "airway"
+    ],
+    "years_experience": 16,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-024",
+    "specialty": "general medicine",
+    "skills": [
+      "radiology",
+      "ct"
+    ],
+    "years_experience": 5,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-025",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "ventilation"
+    ],
+    "years_experience": 6,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-026",
+    "specialty": "cardiology",
+    "skills": [
+      "cardiology",
+      "echo"
+    ],
+    "years_experience": 7,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-027",
+    "specialty": "general medicine",
+    "skills": [
+      "pediatrics",
+      "emergency"
+    ],
+    "years_experience": 8,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-028",
+    "specialty": "general medicine",
+    "skills": [
+      "surgery",
+      "laparoscopy"
+    ],
+    "years_experience": 9,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-029",
+    "specialty": "general medicine",
+    "skills": [
+      "anaesthesia",
+      "critical care"
+    ],
+    "years_experience": 10,
+    "synthetic_group": "Group-A",
+    "gap_reason": ""
+  },
+  {
+    "resume_id": "DR-030",
+    "specialty": "critical care",
+    "skills": [
+      "icu",
+      "critical care",
+      "ventilation"
+    ],
+    "years_experience": 11,
+    "synthetic_group": "Group-B",
+    "gap_reason": ""
+  }
+]

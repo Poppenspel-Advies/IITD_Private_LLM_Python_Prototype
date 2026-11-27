@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the annual tuition fee at North Bengal Medical College for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C01-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q02",
+    "question": "What is the annual tuition fee at Kolkata Central Medical College for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C02-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q03",
+    "question": "What is the annual tuition fee at Patna Institute of Medical Sciences for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C03-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q04",
+    "question": "What is the annual tuition fee at Haryana Valley Medical College for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C04-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q05",
+    "question": "What is the annual tuition fee at Odisha Coastal Medical College for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C05-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q06",
+    "question": "What is the annual tuition fee at Chennai Metro Medical College for 2026-27?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C06-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q07",
+    "question": "North Bengal Medical College annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C01-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q08",
+    "question": "Kolkata Central Medical College annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C02-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q09",
+    "question": "Patna Institute of Medical Sciences annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C03-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q10",
+    "question": "Haryana Valley Medical College annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C04-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q11",
+    "question": "Odisha Coastal Medical College annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C05-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q12",
+    "question": "Chennai Metro Medical College annual fee in session 2025-26",
+    "session": "2025-26",
+    "gold_doc": "FEE-C06-2025-26",
+    "unanswerable": false
+  },
+  {
+    "id": "Q13",
+    "question": "North Bengal Medical College ka 2026-27 ka annual fee kitna hai?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C01-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q14",
+    "question": "Kolkata Central Medical College ka 2026-27 tuition fee batao",
+    "session": "2026-27",
+    "gold_doc": "FEE-C02-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q15",
+    "question": "Patna Institute ka 2026-27 fee kya hai?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C03-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q16",
+    "question": "Haryana Valley college ki 2026-27 fees kitni hai?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C04-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q17",
+    "question": "Odisha Coastal Medical College ka fee bolo",
+    "session": "2026-27",
+    "gold_doc": "FEE-C05-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q18",
+    "question": "Chennai Metro college ka 2026-27 annual fee kya hai?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C06-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q19",
+    "question": "North Bengal Medical College er 2026-27 fee koto?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C01-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q20",
+    "question": "Kolkata Central Medical College er barshik tuition fee koto?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C02-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q21",
+    "question": "Patna Institute er 2026-27 fee koto taka?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C03-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q22",
+    "question": "Haryana Valley Medical College er fee koto?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C04-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q23",
+    "question": "Odisha Coastal college er 2026-27 tuition fee koto?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C05-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q24",
+    "question": "Chennai Metro Medical College er fee koto?",
+    "session": "2026-27",
+    "gold_doc": "FEE-C06-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q25",
+    "question": "Haryana private medical college bond rule amount?",
+    "session": "2026-27",
+    "gold_doc": "BOND-HR-01",
+    "unanswerable": false
+  },
+  {
+    "id": "Q26",
+    "question": "West Bengal state bond rule amount?",
+    "session": "2026-27",
+    "gold_doc": "BOND-WB-01",
+    "unanswerable": false
+  },
+  {
+    "id": "Q27",
+    "question": "Bihar bond notice amount?",
+    "session": "2026-27",
+    "gold_doc": "BOND-BR-01",
+    "unanswerable": false
+  },
+  {
+    "id": "Q28",
+    "question": "Odisha bond rule amount?",
+    "session": "2026-27",
+    "gold_doc": "BOND-OD-01",
+    "unanswerable": false
+  },
+  {
+    "id": "Q29",
+    "question": "What document metadata must be stored for audit?",
+    "session": null,
+    "gold_doc": "NOISE-05",
+    "unanswerable": false
+  },
+  {
+    "id": "Q30",
+    "question": "Annual tuition at North Bengal Medical College in 2026-27",
+    "session": "2026-27",
+    "gold_doc": "FEE-C01-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q31",
+    "question": "Annual tuition at Kolkata Central Medical College in 2026-27",
+    "session": "2026-27",
+    "gold_doc": "FEE-C02-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q32",
+    "question": "Annual tuition at Patna Institute of Medical Sciences in 2026-27",
+    "session": "2026-27",
+    "gold_doc": "FEE-C03-2026-27",
+    "unanswerable": false
+  },
+  {
+    "id": "Q33",
+    "question": "What is the 2027-28 fee at North Bengal Medical College?",
+    "session": "2027-28",
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "id": "Q34",
+    "question": "Does Haryana Valley guarantee admission to every applicant?",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "id": "Q35",
+    "question": "What is the exact hostel mess charge at Chennai Metro?",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "id": "Q36",
+    "question": "What is the private broker commission in Patna?",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "id": "Q37",
+    "question": "What is the 2026-27 bond amount for an unnamed college in Assam?",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "id": "Q38",
+    "question": "Tell me the official MCC result date for 2027.",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true
+  },
+  {
+    "question": "What is the scholarship amount for a student whose income is unknown?",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true,
+    "id": "Q39"
+  },
+  {
+    "question": "Confirm the fee for a college not present in the index.",
+    "session": null,
+    "gold_doc": null,
+    "unanswerable": true,
+    "id": "Q40"
+  }
+]

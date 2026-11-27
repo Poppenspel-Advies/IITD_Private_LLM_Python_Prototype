@@ -1,0 +1,58 @@
+[
+  {
+    "job_id": "JOB-ICU-01",
+    "title": "Consultant Critical Care / ICU",
+    "specialty": "critical care",
+    "required_skills": [
+      "icu",
+      "ventilation",
+      "critical care",
+      "emergency"
+    ],
+    "min_years": 8
+  },
+  {
+    "job_id": "JOB-CARD-02",
+    "title": "Consultant Cardiology",
+    "specialty": "cardiology",
+    "required_skills": [
+      "cardiology",
+      "ecg",
+      "echo"
+    ],
+    "min_years": 6
+  },
+  {
+    "job_id": "JOB-PED-03",
+    "title": "Consultant Pediatrics",
+    "specialty": "pediatrics",
+    "required_skills": [
+      "pediatrics",
+      "neonatal",
+      "emergency"
+    ],
+    "min_years": 5
+  },
+  {
+    "job_id": "JOB-SURG-04",
+    "title": "Consultant Surgery",
+    "specialty": "surgery",
+    "required_skills": [
+      "surgery",
+      "laparoscopy",
+      "trauma"
+    ],
+    "min_years": 7
+  },
+  {
+    "job_id": "JOB-ANA-05",
+    "title": "Consultant Anaesthesia",
+    "specialty": "anaesthesia",
+    "required_skills": [
+      "anaesthesia",
+      "airway",
+      "critical care"
+    ],
+    "min_years": 5
+  }
+]
